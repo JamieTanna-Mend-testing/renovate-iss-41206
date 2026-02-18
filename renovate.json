@@ -3,6 +3,7 @@
 	"extends": [
 		"config:recommended"
 	],
+	"minimumReleaseAge": "35 days",
 	"lockFileMaintenance": {
 		"enabled": true,
 		"schedule": [
